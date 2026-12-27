@@ -5,7 +5,7 @@ package tenant_test
 import (
 	"testing"
 
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 // TestCreateAPIKey_Success verifies API key creation returns raw_key.

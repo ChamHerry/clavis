@@ -14,7 +14,7 @@ import (
 	"github.com/gogf/gf/v2/errors/gcode"
 	"github.com/gogf/gf/v2/errors/gerror"
 
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 const defaultTOTPTokenTTL = 5 * time.Minute

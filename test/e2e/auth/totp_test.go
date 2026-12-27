@@ -13,8 +13,8 @@ import (
 	"github.com/gogf/gf/v2/frame/g"
 	ptotp "github.com/pquerna/otp/totp"
 
-	"multi-tenant-saas/internal/service"
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/service"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 func TestTOTP_FullLoginFlow(t *testing.T) {
@@ -62,8 +62,8 @@ func TestTOTP_FullLoginFlow(t *testing.T) {
 	}
 	verifyResp := loginClient.POST("/api/v1/auth/verify-totp", fmt.Sprintf(`{"totp_token":"%s","code":"%s"}`, token, verifyCode))
 	testutil.AssertSuccess(t, verifyResp)
-	testutil.AssertCookieSet(t, verifyResp, "saas_template_session")
-	testutil.AssertCookieSet(t, verifyResp, "saas_template_csrf")
+	testutil.AssertCookieSet(t, verifyResp, "clavis_session")
+	testutil.AssertCookieSet(t, verifyResp, "clavis_csrf")
 
 	sessionResp := loginClient.GET("/api/v1/auth/session")
 	testutil.AssertSuccess(t, sessionResp)

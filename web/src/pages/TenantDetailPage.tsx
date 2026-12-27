@@ -117,7 +117,7 @@ export function TenantDetailPage() {
 
       <section>
         <Card>
-          <CardHeader title={t('tenantDetail.capabilityTitle', 'Template capability boundary')} description={t('tenantDetail.capabilityDescription', 'This project keeps only generic multi-tenant SaaS administration capabilities and does not include domain-specific business models.')} />
+          <CardHeader title={t('tenantDetail.capabilityTitle', 'Template capability boundary')} description={t('tenantDetail.capabilityDescription', 'This project keeps only generic multi-tenant administration capabilities and does not include domain-specific business models.')} />
           <div className="space-y-3 text-sm text-muted">
             <div className="rounded-panel bg-surface-soft p-3"><span className="font-bold text-ink">{t('tenantDetail.accessBoundaryTitle', 'Access boundary')}</span><p>{t('tenantDetail.accessBoundaryDescription', 'Member roles, organization API key scopes, and platform administrator permissions jointly control console access.')}</p></div>
             <div className="rounded-panel bg-surface-soft p-3"><span className="font-bold text-ink">{t('tenantDetail.extensionPointTitle', 'Extension point')}</span><p>{t('tenantDetail.extensionPointDescription', 'Future business tables should explicitly bind tenant_id and reuse the existing RBAC and audit services.')}</p></div>

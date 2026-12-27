@@ -108,7 +108,7 @@
   },
   "auth": {
     "shell": {
-      "badge": "Multi-tenant SaaS template",
+      "badge": "Unified authentication center",
       "titlePrefix": "Secure multi-tenant",
       "titleHighlight": "console",
       "description": "A frontend console template built with HttpOnly cookies, organization context, and permission snapshots.",

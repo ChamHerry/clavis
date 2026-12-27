@@ -3,7 +3,7 @@ package member
 import (
 	"context"
 
-	"multi-tenant-saas/api/member/v1"
+	"github.com/wavexzore/clavis/api/member/v1"
 )
 
 type IMemberV1 interface {

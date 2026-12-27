@@ -26,8 +26,8 @@ ON CONFLICT (key) DO NOTHING;
 INSERT INTO public.system_config (key, value, value_type, description) VALUES
 ('auth.session.absoluteTTL',            '168h',  'string',  'Session absolute TTL'),
 ('auth.session.idleTTL',                '12h',   'string',  'Session idle TTL'),
-('auth.session.cookie.name',            'saas_template_session', 'string', 'Session cookie name'),
-('auth.session.cookie.csrfName',        'saas_template_csrf',   'string', 'CSRF cookie name'),
+('auth.session.cookie.name',            'clavis_session', 'string', 'Session cookie name'),
+('auth.session.cookie.csrfName',        'clavis_csrf',   'string', 'CSRF cookie name'),
 ('auth.session.cookie.path',            '/',     'string',  'Cookie path'),
 ('auth.session.cookie.domain',          '',      'string',  'Cookie domain (empty = auto)'),
 ('server.env',                          'local', 'string',  'Server environment (local/test/prod)')

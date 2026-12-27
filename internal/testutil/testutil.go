@@ -12,8 +12,8 @@ import (
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/os/gcfg"
 
-	"multi-tenant-saas/internal/controller"
-	"multi-tenant-saas/internal/middleware"
+	"github.com/wavexzore/clavis/internal/controller"
+	"github.com/wavexzore/clavis/internal/middleware"
 )
 
 // TestSuite manages the integration test lifecycle: database, HTTP server, per-test isolation.

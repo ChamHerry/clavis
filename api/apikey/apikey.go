@@ -3,7 +3,7 @@ package apikey
 import (
 	"context"
 
-	"multi-tenant-saas/api/apikey/v1"
+	"github.com/wavexzore/clavis/api/apikey/v1"
 )
 
 type IAPIKeyV1 interface {

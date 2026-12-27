@@ -6,7 +6,7 @@ import (
 	"os"
 	"testing"
 
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 var suite *testutil.TestSuite

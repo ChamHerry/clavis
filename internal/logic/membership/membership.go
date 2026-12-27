@@ -10,10 +10,10 @@ import (
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/frame/g"
 
-	"multi-tenant-saas/internal/dao"
-	"multi-tenant-saas/internal/model/do"
-	"multi-tenant-saas/internal/service"
-	"multi-tenant-saas/utility/uuid"
+	"github.com/wavexzore/clavis/internal/dao"
+	"github.com/wavexzore/clavis/internal/model/do"
+	"github.com/wavexzore/clavis/internal/service"
+	"github.com/wavexzore/clavis/utility/uuid"
 )
 
 var (

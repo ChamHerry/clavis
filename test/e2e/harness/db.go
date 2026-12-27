@@ -8,7 +8,7 @@ import (
 
 	"github.com/gogf/gf/v2/frame/g"
 
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 func ResetDatabase(t *testing.T) context.Context {

@@ -3,7 +3,7 @@ package tenant
 import (
 	"context"
 
-	"multi-tenant-saas/api/tenant/v1"
+	"github.com/wavexzore/clavis/api/tenant/v1"
 )
 
 type ITenantV1 interface {

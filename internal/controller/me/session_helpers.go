@@ -6,8 +6,8 @@ import (
 	"net/netip"
 	"strings"
 
-	"multi-tenant-saas/api/me/v1"
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/api/me/v1"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 func toSessionItem(session *service.AuthSession, currentSessionID string) v1.SessionItem {

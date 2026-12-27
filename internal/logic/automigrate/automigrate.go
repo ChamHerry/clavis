@@ -7,8 +7,8 @@ import (
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/golang-migrate/migrate/v4"
 
-	"multi-tenant-saas/internal/service"
-	migrationfiles "multi-tenant-saas/manifest/migration"
+	"github.com/wavexzore/clavis/internal/service"
+	migrationfiles "github.com/wavexzore/clavis/manifest/migration"
 )
 
 type sAutoMigrate struct{}

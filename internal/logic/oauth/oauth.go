@@ -24,10 +24,10 @@ import (
 	"golang.org/x/oauth2/github"
 	"golang.org/x/oauth2/google"
 
-	"multi-tenant-saas/internal/dao"
-	"multi-tenant-saas/internal/model/do"
-	"multi-tenant-saas/internal/service"
-	"multi-tenant-saas/utility/uuid"
+	"github.com/wavexzore/clavis/internal/dao"
+	"github.com/wavexzore/clavis/internal/model/do"
+	"github.com/wavexzore/clavis/internal/service"
+	"github.com/wavexzore/clavis/utility/uuid"
 )
 
 const (

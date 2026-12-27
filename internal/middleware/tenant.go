@@ -7,7 +7,7 @@ import (
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/net/ghttp"
 
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 type tenantSelectorCandidate struct {

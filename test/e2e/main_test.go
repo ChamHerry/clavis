@@ -5,7 +5,7 @@ package e2e_test
 import (
 	"testing"
 
-	"multi-tenant-saas/test/e2e/harness"
+	"github.com/wavexzore/clavis/test/e2e/harness"
 )
 
 func TestHarnessSmoke(t *testing.T) {

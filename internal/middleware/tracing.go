@@ -7,7 +7,7 @@ import (
 	"github.com/gogf/gf/v2/frame/g"
 	"github.com/gogf/gf/v2/net/ghttp"
 
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 // Tracing logs every API request with structured fields: method, path, status,

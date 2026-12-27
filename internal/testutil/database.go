@@ -10,20 +10,20 @@ import (
 	"github.com/gogf/gf/v2/database/gdb"
 	"github.com/gogf/gf/v2/frame/g"
 
-	"multi-tenant-saas/internal/service"
-	"multi-tenant-saas/utility/crypto"
+	"github.com/wavexzore/clavis/internal/service"
+	"github.com/wavexzore/clavis/utility/crypto"
 
 	_ "github.com/gogf/gf/contrib/drivers/pgsql/v2"
-	_ "multi-tenant-saas/internal/logic"
+	_ "github.com/wavexzore/clavis/internal/logic"
 )
 
 const (
 	testDBHost     = "127.0.0.1"
 	testDBPort     = "55432"
-	testDBUser     = "saas_template"
+	testDBUser     = "clavis"
 	testDBPass     = "secret"
-	testDBMainName = "saas_template"
-	testDBTestName = "saas_template_test"
+	testDBMainName = "clavis"
+	testDBTestName = "clavis_test"
 )
 
 // SetupTestDB ensures the test database exists and GoFrame is configured to use it.

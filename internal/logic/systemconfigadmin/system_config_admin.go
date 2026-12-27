@@ -13,10 +13,10 @@ import (
 	"github.com/gogf/gf/v2/errors/gcode"
 	"github.com/gogf/gf/v2/errors/gerror"
 
-	"multi-tenant-saas/internal/dao"
-	"multi-tenant-saas/internal/model/do"
-	"multi-tenant-saas/internal/model/entity"
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/internal/dao"
+	"github.com/wavexzore/clavis/internal/model/do"
+	"github.com/wavexzore/clavis/internal/model/entity"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 const maskedSecretValue = "********"

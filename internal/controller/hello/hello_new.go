@@ -5,7 +5,7 @@
 package hello
 
 import (
-	"multi-tenant-saas/api/hello"
+	"github.com/wavexzore/clavis/api/hello"
 )
 
 type ControllerV1 struct{}

@@ -27,7 +27,7 @@ CREATE INDEX IF NOT EXISTS idx_user_backup_codes_unused
 INSERT INTO public.system_config (key, value, value_type, description)
 VALUES
   ('auth.totp.enabled', 'true', 'bool', 'TOTP 2FA global feature flag'),
-  ('auth.totp.issuer', 'Multi-Tenant-SaaS', 'string', 'Issuer displayed in authenticator apps'),
+  ('auth.totp.issuer', 'Clavis', 'string', 'Issuer displayed in authenticator apps'),
   ('auth.totp.tokenTTL', '5m', 'string', 'Temporary TOTP login token TTL'),
   ('auth.totp.rateLimitAttempts', '5', 'number', 'Maximum failed TOTP verify attempts per window'),
   ('auth.totp.rateLimitWindow', '5m', 'string', 'TOTP verify attempt rate-limit window'),

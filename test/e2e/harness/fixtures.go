@@ -2,7 +2,7 @@
 
 package harness
 
-import "multi-tenant-saas/internal/testutil"
+import "github.com/wavexzore/clavis/internal/testutil"
 
 const TestPassword = "TestPassword12345!"
 

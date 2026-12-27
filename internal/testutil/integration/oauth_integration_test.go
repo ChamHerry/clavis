@@ -18,8 +18,8 @@ import (
 
 	ptotp "github.com/pquerna/otp/totp"
 
-	"multi-tenant-saas/internal/service"
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/service"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 type fakeOAuthProfile struct {

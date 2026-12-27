@@ -10,7 +10,7 @@ import (
 
 	"github.com/gogf/gf/v2/frame/g"
 
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 // TestRegister_Success verifies the full register chain.
@@ -32,8 +32,8 @@ func TestRegister_Success(t *testing.T) {
 	if user["status"] != "active" {
 		t.Fatalf("expected status active, got %v", user["status"])
 	}
-	testutil.AssertCookieSet(t, resp, "saas_template_session")
-	testutil.AssertCookieSet(t, resp, "saas_template_csrf")
+	testutil.AssertCookieSet(t, resp, "clavis_session")
+	testutil.AssertCookieSet(t, resp, "clavis_csrf")
 
 	// Verify first user is super_admin.
 	resp = suite.Client.GET("/api/v1/me/access")

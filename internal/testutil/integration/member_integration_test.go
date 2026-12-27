@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"testing"
 
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 // createTestTenant is a helper that registers a user and creates a tenant.

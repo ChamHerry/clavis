@@ -3,7 +3,7 @@ package bizctx
 import (
 	"context"
 
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 type sBizCtx struct{}

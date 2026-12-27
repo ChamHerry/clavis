@@ -9,7 +9,7 @@ import (
 	"syscall"
 	"testing"
 
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 type Runtime struct {

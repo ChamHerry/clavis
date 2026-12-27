@@ -1,6 +1,6 @@
 <div align="center">
 
-# Multi-Tenant SaaS Platform Template
+# Clavis — Unified Authentication Center
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![Go Version](https://img.shields.io/badge/Go-1.25-00ADD8?logo=go)](https://go.dev/)
@@ -8,9 +8,9 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql)](https://www.postgresql.org/)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker)](https://www.docker.com/)
 
-**Production-ready GoFrame + React template for building multi-tenant SaaS applications.**
+**Unified authentication center built with GoFrame + React — one login, many downstream applications.**
 
-Start building your SaaS product today — with authentication, multi-tenancy, RBAC, and audit logging already solved.
+Clavis centralizes identity, tenancy, RBAC, sessions, API keys and audit logging, so every application behind it inherits the same verification chain instead of rebuilding one.
 
 [Quick Start](#-quick-start) ·
 [Documentation](docs/) ·
@@ -23,11 +23,13 @@ Start building your SaaS product today — with authentication, multi-tenancy, R
 
 ## What is this?
 
-A **batteries-included SaaS control-plane** that handles everything every multi-tenant application needs — so you can focus on your product's unique value instead of rebuilding auth, tenants, permissions, and audit trails from scratch.
+Clavis is a **self-hosted identity and access control plane**. Applications delegate login to it, and every downstream service shares one verification chain instead of shipping its own password, session and permission code.
 
-**The problem:** Every SaaS product needs the same foundation: user registration, tenant isolation, role-based access control, API key management, audit logging. Rebuilding this for each new product wastes weeks.
+**The problem:** Identity is the component every product needs and nobody wants to own twice. One password store per application means duplicated MFA, duplicated lockout rules, duplicated audit trails, and inconsistent answers to "who is this, and what may they touch?".
 
-**This solution:** Clone this template, add your business tables (bound to `tenant_id`), and you have a working SaaS product in hours, not months. It's intentionally stripped of billing, quotas, and package management — you add your own commercial model on top.
+**This solution:** Clavis owns accounts, credentials, sessions, tenant membership, RBAC, API keys and audit history in one place. Business applications integrate through the same normalized subject and tenancy model. Billing, quotas and commercial packaging stay out of scope.
+
+The codebase already ships the authentication and multi-tenancy foundation; the unified-provider surface (OIDC/OAuth2 authorization server, SSO, downstream application registry) is the direction of travel.
 
 ## Table of Contents
 
@@ -167,8 +169,8 @@ graph TB
 
 ```bash
 # Clone and start everything
-git clone https://github.com/ChamHerry/multi-tenant-saas.git
-cd multi-tenant-saas
+git clone https://github.com/ChamHerry/clavis.git
+cd clavis
 scripts/manage-docker.sh start
 
 # The app is at http://127.0.0.1:8000
@@ -186,8 +188,8 @@ scripts/manage-docker.sh dev
 
 ```bash
 # Clone the repo
-git clone https://github.com/ChamHerry/multi-tenant-saas.git
-cd multi-tenant-saas
+git clone https://github.com/ChamHerry/clavis.git
+cd clavis
 
 # Start infrastructure
 docker compose up -d postgres redis
@@ -379,8 +381,8 @@ Contributions are welcome! Here's how to get started:
 
 ```bash
 # Clone and start dev environment
-git clone https://github.com/ChamHerry/multi-tenant-saas.git
-cd multi-tenant-saas
+git clone https://github.com/ChamHerry/clavis.git
+cd clavis
 
 # Start infrastructure
 docker compose up -d postgres redis

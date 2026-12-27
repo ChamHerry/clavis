@@ -3,7 +3,7 @@ package totp
 import (
 	"context"
 
-	"multi-tenant-saas/api/totp/v1"
+	"github.com/wavexzore/clavis/api/totp/v1"
 )
 
 type IAuthPublicV1 interface {

@@ -5,7 +5,7 @@ package tenant_test
 import (
 	"testing"
 
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 // createExplicitTenant registers a user and creates a tenant, returning user ID and tenant ID.

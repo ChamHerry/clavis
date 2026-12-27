@@ -8,9 +8,9 @@ import (
 	"github.com/gogf/gf/v2/errors/gcode"
 	"github.com/gogf/gf/v2/errors/gerror"
 
-	apime "multi-tenant-saas/api/me"
-	"multi-tenant-saas/api/me/v1"
-	"multi-tenant-saas/internal/service"
+	apime "github.com/wavexzore/clavis/api/me"
+	"github.com/wavexzore/clavis/api/me/v1"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 type ControllerV1 struct{}

@@ -1,4 +1,4 @@
--- Remove RepoMind/code-analysis product domain from the reusable multi-tenant SaaS template.
+-- Remove RepoMind/code-analysis product domain from the reusable Clavis core.
 -- Runtime code must no longer reference these tables before this migration runs.
 
 DELETE FROM public.plan_entitlements

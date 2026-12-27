@@ -3,7 +3,7 @@ package user
 import (
 	"testing"
 
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 func TestValidateIdentityInput(t *testing.T) {

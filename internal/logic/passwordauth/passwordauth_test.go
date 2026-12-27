@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 type passwordAuthTestConfig struct{}

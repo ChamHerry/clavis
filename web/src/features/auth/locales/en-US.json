@@ -14,7 +14,7 @@
     "tokenRequired": "Reset token is required"
   },
   "login": {
-    "title": "Sign in to the SaaS console",
+    "title": "Sign in to Clavis",
     "description": "Use your production account to access the console. Credentials are stored by the backend in HttpOnly cookies; the frontend never stores access tokens.",
     "emailLabel": "Email",
     "emailPlaceholder": "admin@example.com",
@@ -81,7 +81,7 @@
     "backToLogin": "Back to sign in"
   },
   "register": {
-    "title": "Register for the SaaS console",
+    "title": "Register for Clavis",
     "description": "After you create a production account, the system prepares a default organization. If this is the first registration, the backend grants platform administrator access for initialization.",
     "emailLabel": "Email",
     "emailPlaceholder": "admin@example.com",

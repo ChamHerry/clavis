@@ -4,9 +4,9 @@ import (
 	"context"
 	"time"
 
-	apiaudit "multi-tenant-saas/api/audit"
-	"multi-tenant-saas/api/audit/v1"
-	"multi-tenant-saas/internal/service"
+	apiaudit "github.com/wavexzore/clavis/api/audit"
+	"github.com/wavexzore/clavis/api/audit/v1"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 type ControllerV1 struct{}

@@ -3,7 +3,7 @@ package platformadmin
 import (
 	"testing"
 
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 func TestPlatformRolePermissions(t *testing.T) {

@@ -3,7 +3,7 @@ package membership
 import (
 	"testing"
 
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 func TestDefaultTenantNameAndSlug(t *testing.T) {

@@ -5,7 +5,7 @@
 package dao
 
 import (
-	"multi-tenant-saas/internal/dao/internal"
+	"github.com/wavexzore/clavis/internal/dao/internal"
 )
 
 // passwordResetTokensDao is the data access object for the table password_reset_tokens.

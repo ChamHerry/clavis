@@ -5,7 +5,7 @@ import (
 
 	"github.com/gogf/gf/v2/frame/g"
 
-	authv1 "multi-tenant-saas/api/auth/v1"
+	authv1 "github.com/wavexzore/clavis/api/auth/v1"
 )
 
 type AuthUserRes = authv1.AuthUserRes

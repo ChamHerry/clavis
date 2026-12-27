@@ -3,7 +3,7 @@ package me
 import (
 	"context"
 
-	"multi-tenant-saas/api/me/v1"
+	"github.com/wavexzore/clavis/api/me/v1"
 )
 
 type IMeV1 interface {

@@ -5,7 +5,7 @@
 package dao
 
 import (
-	"multi-tenant-saas/internal/dao/internal"
+	"github.com/wavexzore/clavis/internal/dao/internal"
 )
 
 // emailVerificationTokensDao is the data access object for the table email_verification_tokens.

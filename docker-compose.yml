@@ -3,8 +3,8 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: multi-tenant-saas-local
-    container_name: multi-tenant-saas
+    image: clavis-local
+    container_name: clavis
     restart: unless-stopped
     depends_on:
       postgres:
@@ -23,16 +23,16 @@ services:
 
   postgres:
     image: postgres:16-alpine
-    container_name: multi-tenant-saas-postgres
+    container_name: clavis-postgres
     restart: unless-stopped
     ports:
       - "55432:5432"
     environment:
-      POSTGRES_DB: saas_template
-      POSTGRES_USER: saas_template
+      POSTGRES_DB: clavis
+      POSTGRES_USER: clavis
       POSTGRES_PASSWORD: secret
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U saas_template -d saas_template"]
+      test: ["CMD-SHELL", "pg_isready -U clavis -d clavis"]
       interval: 10s
       timeout: 5s
       retries: 5
@@ -41,7 +41,7 @@ services:
 
   redis:
     image: redis:7-alpine
-    container_name: multi-tenant-saas-redis
+    container_name: clavis-redis
     restart: unless-stopped
     volumes:
       - redis-data:/data

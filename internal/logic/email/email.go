@@ -8,7 +8,7 @@ import (
 
 	"github.com/gogf/gf/v2/frame/g"
 
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 func init() {
@@ -102,7 +102,7 @@ func (s *sEmail) SendPasswordChanged(ctx context.Context, in service.SendPasswor
 }
 
 func buildPasswordResetBody(from string, in service.SendPasswordResetInput) string {
-	appName := "SaaS Console"
+	appName := "Clavis Console"
 	var b strings.Builder
 	b.WriteString(fmt.Sprintf("From: %s\r\n", from))
 	b.WriteString(fmt.Sprintf("To: %s\r\n", in.ToEmail))
@@ -121,7 +121,7 @@ func buildPasswordResetBody(from string, in service.SendPasswordResetInput) stri
 }
 
 func buildPasswordChangedBody(from string, in service.SendPasswordChangedInput) string {
-	appName := "SaaS Console"
+	appName := "Clavis Console"
 	var b strings.Builder
 	b.WriteString(fmt.Sprintf("From: %s\r\n", from))
 	b.WriteString(fmt.Sprintf("To: %s\r\n", in.ToEmail))
@@ -140,7 +140,7 @@ func buildPasswordChangedBody(from string, in service.SendPasswordChangedInput) 
 }
 
 func buildVerificationBody(from string, in service.SendEmailVerificationInput) string {
-	appName := "SaaS Console"
+	appName := "Clavis Console"
 	var b strings.Builder
 	b.WriteString(fmt.Sprintf("From: %s\r\n", from))
 	b.WriteString(fmt.Sprintf("To: %s\r\n", in.ToEmail))

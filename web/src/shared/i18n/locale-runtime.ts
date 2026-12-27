@@ -6,7 +6,7 @@ import {
   type SupportedLanguage,
 } from './languages'
 
-export const LOCALE_CHANGE_EVENT = 'saas-template:locale-change'
+export const LOCALE_CHANGE_EVENT = 'clavis:locale-change'
 
 export function readBrowserLanguages(): readonly string[] {
   if (typeof navigator === 'undefined') return []

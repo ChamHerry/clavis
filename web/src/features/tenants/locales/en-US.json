@@ -164,7 +164,7 @@
     "notFoundTitle": "Organization not found",
     "notFoundDescription": "The backend did not return organization data.",
     "capabilityTitle": "Template capability boundary",
-    "capabilityDescription": "This project keeps only generic multi-tenant SaaS administration capabilities and does not include domain-specific business models.",
+    "capabilityDescription": "This project keeps only generic multi-tenant administration capabilities and does not include domain-specific business models.",
     "accessBoundaryTitle": "Access boundary",
     "accessBoundaryDescription": "Member roles, organization API key scopes, and platform administrator permissions jointly control console access.",
     "extensionPointTitle": "Extension point",

@@ -3,7 +3,7 @@ package audit
 import (
 	"context"
 
-	"multi-tenant-saas/api/audit/v1"
+	"github.com/wavexzore/clavis/api/audit/v1"
 )
 
 type IAuditV1 interface {

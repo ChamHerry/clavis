@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 // TestHealthCheck verifies /healthz and /readyz endpoints.

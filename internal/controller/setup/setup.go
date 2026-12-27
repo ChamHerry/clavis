@@ -3,9 +3,9 @@ package setup
 import (
 	"context"
 
-	setupapi "multi-tenant-saas/api/setup"
-	"multi-tenant-saas/api/setup/v1"
-	"multi-tenant-saas/internal/service"
+	setupapi "github.com/wavexzore/clavis/api/setup"
+	"github.com/wavexzore/clavis/api/setup/v1"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 type ControllerV1 struct{}

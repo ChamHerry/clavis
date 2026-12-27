@@ -3,7 +3,7 @@ package admin
 import (
 	"context"
 
-	"multi-tenant-saas/api/admin/v1"
+	"github.com/wavexzore/clavis/api/admin/v1"
 )
 
 type IAdminV1 interface {

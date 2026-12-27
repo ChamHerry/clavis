@@ -5,7 +5,7 @@
 package dao
 
 import (
-	"multi-tenant-saas/internal/dao/internal"
+	"github.com/wavexzore/clavis/internal/dao/internal"
 )
 
 // systemConfigDao is the data access object for the table system_config.

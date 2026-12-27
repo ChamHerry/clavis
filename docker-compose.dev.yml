@@ -18,8 +18,8 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.dev
-    image: multi-tenant-saas-dev
-    container_name: multi-tenant-saas-dev
+    image: clavis-dev
+    container_name: clavis-dev
     working_dir: /app
     entrypoint: ["sh", "/app/scripts/dev-entrypoint.sh"]
     ports:

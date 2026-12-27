@@ -3,7 +3,7 @@ package setup
 import (
 	"context"
 
-	"multi-tenant-saas/api/setup/v1"
+	"github.com/wavexzore/clavis/api/setup/v1"
 )
 
 type ISetupV1 interface {

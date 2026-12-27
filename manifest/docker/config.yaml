@@ -28,7 +28,7 @@ redis:
 
 database:
   default:
-    link: "pgsql:saas_template:secret@tcp(postgres:5432)/saas_template"
+    link: "pgsql:clavis:secret@tcp(postgres:5432)/clavis"
     debug: false
     charset: "utf8"
     dryRun: false

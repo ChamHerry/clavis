@@ -3,8 +3,8 @@ package admin
 import (
 	"context"
 
-	"multi-tenant-saas/api/admin/v1"
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/api/admin/v1"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 func (c *ControllerV1) ListSystemConfigs(ctx context.Context, req *v1.ListSystemConfigsReq) (res *v1.SystemConfigListRes, err error) {

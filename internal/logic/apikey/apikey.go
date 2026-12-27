@@ -15,11 +15,11 @@ import (
 	"github.com/gogf/gf/v2/errors/gcode"
 	"github.com/gogf/gf/v2/errors/gerror"
 
-	"multi-tenant-saas/internal/dao"
-	"multi-tenant-saas/internal/logic/rbac"
-	"multi-tenant-saas/internal/model/do"
-	"multi-tenant-saas/internal/service"
-	"multi-tenant-saas/utility/uuid"
+	"github.com/wavexzore/clavis/internal/dao"
+	"github.com/wavexzore/clavis/internal/logic/rbac"
+	"github.com/wavexzore/clavis/internal/model/do"
+	"github.com/wavexzore/clavis/internal/service"
+	"github.com/wavexzore/clavis/utility/uuid"
 )
 
 var internalIDPattern = regexp.MustCompile(`^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$`)

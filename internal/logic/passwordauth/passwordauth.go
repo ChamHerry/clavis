@@ -20,10 +20,10 @@ import (
 	"github.com/gogf/gf/v2/frame/g"
 	"golang.org/x/crypto/bcrypt"
 
-	"multi-tenant-saas/internal/dao"
-	"multi-tenant-saas/internal/model/do"
-	"multi-tenant-saas/internal/service"
-	"multi-tenant-saas/utility/uuid"
+	"github.com/wavexzore/clavis/internal/dao"
+	"github.com/wavexzore/clavis/internal/model/do"
+	"github.com/wavexzore/clavis/internal/service"
+	"github.com/wavexzore/clavis/utility/uuid"
 )
 
 const (
@@ -32,7 +32,7 @@ const (
 	defaultPasswordMinLen = 15
 	defaultBcryptCost     = 12
 
-	firstPlatformAdminLockKey = "multi-tenant-saas:first-platform-admin-bootstrap"
+	firstPlatformAdminLockKey = "github.com/wavexzore/clavis:first-platform-admin-bootstrap"
 	platformSuperAdminRole    = "super_admin"
 	platformAdminBootstrapLog = "platform_admin.bootstrap_first_user"
 )

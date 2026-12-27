@@ -4,7 +4,7 @@ import (
 	"testing"
 	"testing/fstest"
 
-	migrationfiles "multi-tenant-saas/manifest/migration"
+	migrationfiles "github.com/wavexzore/clavis/manifest/migration"
 )
 
 func TestLatestMigrationVersion(t *testing.T) {

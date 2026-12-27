@@ -472,7 +472,7 @@ import { errorMessage } from '@/shared/api/errors'
 
 - 当前支持 `zh-CN` / `en-US`，默认语言为 `zh-CN`，新增语言时必须同时补齐 shared 与 feature locale JSON。
 - 通用 Locale JSON 放在 `shared/i18n/locales/*.json`，feature 专属校验/业务文案可放在对应 `features/*/locales/*.json`；`shared/i18n/resources.ts` 只负责注册通用资源。
-- 语言持久化 key 固定为 `saas-template.locale`；只在用户手动切换语言时写入，浏览器探测结果不得持久化为显式偏好。
+- 语言持久化 key 固定为 `clavis.locale`；只在用户手动切换语言时写入，浏览器探测结果不得持久化为显式偏好。
 - 页面级 key 按路由/业务域分组：`dashboard.*`、`apiKeys.tenant.*`、`audit.tenant.*`、`admin.users.*`。
 - 跨页面复用文案放在 `common.*`、`audit.common.*`、`admin.common.*`，避免同义文案在多个页面重复定义。
 - 机器值和协议值保持原样展示或用 `<code>`/`Badge` 包裹，不翻译：权限字符串、scope、ID、API 字段名、HTTP 路径、后端 enum 提交值。

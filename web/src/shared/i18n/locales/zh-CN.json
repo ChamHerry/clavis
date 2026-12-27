@@ -108,7 +108,7 @@
   },
   "auth": {
     "shell": {
-      "badge": "多租户 SaaS 模板",
+      "badge": "统一认证中心",
       "titlePrefix": "安全多租户",
       "titleHighlight": "控制台",
       "description": "使用 HttpOnly Cookie、组织上下文和权限快照构建的前端控制台模板。",

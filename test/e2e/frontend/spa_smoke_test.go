@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"multi-tenant-saas/test/e2e/harness"
+	"github.com/wavexzore/clavis/test/e2e/harness"
 )
 
 func TestSPABuildArtifacts(t *testing.T) {

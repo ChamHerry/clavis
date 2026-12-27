@@ -3,9 +3,9 @@ package tenant
 import (
 	"context"
 
-	apitenant "multi-tenant-saas/api/tenant"
-	"multi-tenant-saas/api/tenant/v1"
-	"multi-tenant-saas/internal/service"
+	apitenant "github.com/wavexzore/clavis/api/tenant"
+	"github.com/wavexzore/clavis/api/tenant/v1"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 type ControllerV1 struct{}

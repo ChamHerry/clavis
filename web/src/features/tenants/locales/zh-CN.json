@@ -164,7 +164,7 @@
     "notFoundTitle": "组织不存在",
     "notFoundDescription": "后端未返回组织数据",
     "capabilityTitle": "模板能力边界",
-    "capabilityDescription": "当前项目只保留通用多租户 SaaS 管理能力，不包含具体业务域数据模型。",
+    "capabilityDescription": "当前项目只保留通用多租户管理能力，不包含具体业务域数据模型。",
     "accessBoundaryTitle": "Access boundary",
     "accessBoundaryDescription": "成员角色、组织 API Key scope、平台管理员权限共同控制后台入口。",
     "extensionPointTitle": "Extension point",

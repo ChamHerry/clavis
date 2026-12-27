@@ -5,7 +5,7 @@ package integration_test
 import (
 	"testing"
 
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 // TestPlatformAdmin_Session verifies that a super_admin user can access the admin session.

@@ -7,7 +7,7 @@ package hello
 import (
 	"context"
 
-	"multi-tenant-saas/api/hello/v1"
+	"github.com/wavexzore/clavis/api/hello/v1"
 )
 
 type IHelloV1 interface {

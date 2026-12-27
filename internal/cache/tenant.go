@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"multi-tenant-saas/internal/dao"
-	"multi-tenant-saas/internal/service"
+	"github.com/wavexzore/clavis/internal/dao"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 var tenantCache = New[service.Tenant]()

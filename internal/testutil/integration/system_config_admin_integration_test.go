@@ -12,8 +12,8 @@ import (
 
 	"github.com/gogf/gf/v2/frame/g"
 
-	"multi-tenant-saas/internal/service"
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/service"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 func TestSystemConfigAdmin_CRUDValidationSecretAuditCache(t *testing.T) {

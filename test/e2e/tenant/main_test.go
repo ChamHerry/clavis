@@ -6,8 +6,8 @@ import (
 	"os"
 	"testing"
 
-	"multi-tenant-saas/internal/testutil"
-	"multi-tenant-saas/test/e2e/harness"
+	"github.com/wavexzore/clavis/internal/testutil"
+	"github.com/wavexzore/clavis/test/e2e/harness"
 )
 
 var suite *testutil.TestSuite

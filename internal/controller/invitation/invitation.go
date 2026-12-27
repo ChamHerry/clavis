@@ -4,9 +4,9 @@ import (
 	"context"
 	"time"
 
-	apiinvitation "multi-tenant-saas/api/invitation"
-	"multi-tenant-saas/api/invitation/v1"
-	"multi-tenant-saas/internal/service"
+	apiinvitation "github.com/wavexzore/clavis/api/invitation"
+	"github.com/wavexzore/clavis/api/invitation/v1"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 type ControllerV1 struct{}

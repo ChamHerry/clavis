@@ -9,9 +9,9 @@ import (
 	"github.com/gogf/gf/v2/errors/gerror"
 	"github.com/gogf/gf/v2/net/ghttp"
 
-	totpapi "multi-tenant-saas/api/totp"
-	"multi-tenant-saas/api/totp/v1"
-	"multi-tenant-saas/internal/service"
+	totpapi "github.com/wavexzore/clavis/api/totp"
+	"github.com/wavexzore/clavis/api/totp/v1"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 type AuthPublicControllerV1 struct{}

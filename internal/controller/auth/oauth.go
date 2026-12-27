@@ -8,9 +8,9 @@ import (
 
 	"github.com/gogf/gf/v2/net/ghttp"
 
-	authapi "multi-tenant-saas/api/auth"
-	"multi-tenant-saas/api/auth/v1"
-	"multi-tenant-saas/internal/service"
+	authapi "github.com/wavexzore/clavis/api/auth"
+	"github.com/wavexzore/clavis/api/auth/v1"
+	"github.com/wavexzore/clavis/internal/service"
 )
 
 type OAuthControllerV1 struct{}

@@ -3,7 +3,7 @@ package invitation
 import (
 	"context"
 
-	"multi-tenant-saas/api/invitation/v1"
+	"github.com/wavexzore/clavis/api/invitation/v1"
 )
 
 type IInvitationV1 interface {

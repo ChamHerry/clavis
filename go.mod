@@ -1,4 +1,4 @@
-module multi-tenant-saas
+module github.com/wavexzore/clavis
 
 go 1.25.0
 

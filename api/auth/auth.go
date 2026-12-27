@@ -3,7 +3,7 @@ package auth
 import (
 	"context"
 
-	"multi-tenant-saas/api/auth/v1"
+	"github.com/wavexzore/clavis/api/auth/v1"
 )
 
 type IAuthPublicV1 interface {

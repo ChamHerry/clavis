@@ -1,4 +1,4 @@
--- Removed from the reusable multi-tenant SaaS template.
+-- Removed from the reusable Clavis core.
 -- This version previously introduced shared repository, graph, symbol, and vector
 -- search tables for the RepoMind product domain. Those tables are intentionally
 -- not part of the template baseline.

@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"testing"
 
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 func TestSessionManagement_ListAndRevokeOtherSession(t *testing.T) {

@@ -11,12 +11,12 @@ import (
 	"github.com/gogf/gf/v2/net/ghttp"
 	"github.com/gogf/gf/v2/os/gcmd"
 
-	"multi-tenant-saas/internal/controller"
-	_ "multi-tenant-saas/internal/logic"
-	"multi-tenant-saas/internal/middleware"
-	"multi-tenant-saas/internal/service"
-	"multi-tenant-saas/utility/crypto"
-	credis "multi-tenant-saas/utility/redis"
+	"github.com/wavexzore/clavis/internal/controller"
+	_ "github.com/wavexzore/clavis/internal/logic"
+	"github.com/wavexzore/clavis/internal/middleware"
+	"github.com/wavexzore/clavis/internal/service"
+	"github.com/wavexzore/clavis/utility/crypto"
+	credis "github.com/wavexzore/clavis/utility/redis"
 )
 
 var (

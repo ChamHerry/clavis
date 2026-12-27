@@ -14,7 +14,7 @@
     "tokenRequired": "请输入重置令牌"
   },
   "login": {
-    "title": "登录 SaaS 控制台",
+    "title": "登录 Clavis",
     "description": "使用正式账号登录控制台。登录凭证由后端写入 HttpOnly Cookie，前端不会保存访问令牌。",
     "emailLabel": "邮箱",
     "emailPlaceholder": "admin@example.com",
@@ -81,7 +81,7 @@
     "backToLogin": "返回登录"
   },
   "register": {
-    "title": "注册 SaaS 控制台",
+    "title": "注册 Clavis",
     "description": "创建正式账号后，系统会自动准备一个默认组织；如果这是平台首次注册，该账号会自动成为平台管理员以完成初始化。",
     "emailLabel": "邮箱",
     "emailPlaceholder": "admin@example.com",

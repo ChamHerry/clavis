@@ -3,8 +3,8 @@ package middleware
 import (
 	"github.com/gogf/gf/v2/net/ghttp"
 
-	"multi-tenant-saas/internal/service"
-	"multi-tenant-saas/utility/uuid"
+	"github.com/wavexzore/clavis/internal/service"
+	"github.com/wavexzore/clavis/utility/uuid"
 )
 
 const RequestIDHeader = "X-Request-ID"

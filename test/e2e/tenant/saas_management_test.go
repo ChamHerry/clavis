@@ -5,7 +5,7 @@ package tenant_test
 import (
 	"testing"
 
-	"multi-tenant-saas/internal/testutil"
+	"github.com/wavexzore/clavis/internal/testutil"
 )
 
 // TestCreateInvitation_Success verifies creating an invitation.
