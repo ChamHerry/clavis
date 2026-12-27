@@ -182,9 +182,8 @@ export function AppShell() {
       <aside className="fixed inset-y-0 left-0 z-20 hidden w-[18rem] flex-col border-r border-line bg-white/85 px-4 py-5 shadow-soft backdrop-blur lg:flex">
         {consoleScope === CONSOLE_SCOPE_PLATFORM ? (
           <div className="rounded-panel border border-line bg-transparent px-3 py-3 text-ink">
-            <div className="flex items-center gap-2 text-sm font-black text-danger">
-              <ShieldCheck className="size-4" />
-              {t('nav.items.platformConsole')}
+            <div className="flex items-center gap-2 text-sm">
+              <span className="truncate font-bold text-ink">{t('nav.items.platformConsole')}</span>
             </div>
           </div>
         ) : currentMembership ? (
